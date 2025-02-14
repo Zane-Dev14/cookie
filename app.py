@@ -2,6 +2,7 @@ from flask import Flask, request, make_response, render_template
 import base64
 import hashlib
 import secrets  
+import os
 app = Flask(__name__)
 FLAG = 'ShrestaFF2{T1meTr4vel_Ch33wyCh1p}'
 def validate_cookie(cookie: str) -> str:
@@ -65,4 +66,4 @@ def vault():
     message = validate_cookie(cookie)
     return render_template('vault.html', message=message)
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=5000, debug=False)
+    app.run(host='0.0.0.0', port=int(os.getenv('PORT', 5000)), debug=False)
