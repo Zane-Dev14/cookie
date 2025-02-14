@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vault Access</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 Vault Access</h1>
+        <p class="message">{{ message }}</p>
+        <p class="hint">"The system only trusts travelers from the right year... but how does it check?"</p>
+        <a href="/" class="button">Back</a>
+        <p style="display: none;">Flour, Sugar, Butter, Eggs, Baking Powder, !!!!!Chocolate Chips!!!!!(NOT CAKE)</p>
+        <p style="display: none;">
+            Some travelers leave encoded messages.  Roles are crucial. So is the year,  
+            Others ensure their passage with a secure seal.  
+            We use both, separated by a |  
+            But remember, the seal is made **after** encoding.  
+            <br>🍪🔍 
+        </p>
+        
+                <p style="display:none">Bonus Hint: base64|SHA(Base64)</p>
+
+    </div>
+</body>
+</html>
